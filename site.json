@@ -1,0 +1,53 @@
+{
+  "brand": {
+    "name": "GLOW 3D",
+    "tagline": "Architectural light, printed into form.",
+    "parent": "A Studio Aangan brand",
+    "intro": "Glow 3D designs interior lighting as small pieces of architecture: simple forms, lit from within, each one made to hold a value for its existence."
+  },
+  "about": {
+    "title": "About",
+    "text": [
+      "Glow 3D grew out of Studio Aangan, an architecture and urban design practice in Indore. The lamps carry over from AGAP 3D Prints and take on the studio's way of thinking: proportion, material and the way light falls on a wall.",
+      "Every piece is digitally modelled and 3D printed in the studio, then finished and wired by hand."
+    ]
+  },
+  "products": [
+    {
+      "name": "Fire Place",
+      "type": "Floor lamp",
+      "description": "A twisting column that turns light into a slow flame. The spiral throws soft, moving shadows across the room.",
+      "status": "Available"
+    },
+    {
+      "name": "Shades",
+      "type": "Pendant light",
+      "description": "Tiered rings stacked into a pendant. Light leaks between the layers and draws fine bands on the ceiling.",
+      "status": "Available"
+    },
+    {
+      "name": "New Collection",
+      "type": "Lamps",
+      "description": "A new family of lamps from the studio is on its way.",
+      "status": "Coming soon"
+    }
+  ],
+  "values": [
+    { "title": "Form first", "text": "Simple architectural shapes, designed the way we design buildings." },
+    { "title": "Light from within", "text": "Each piece glows from the inside, so the object itself becomes the light." },
+    { "title": "Made in the studio", "text": "Modelled, printed, finished and wired by hand in Indore." }
+  ],
+  "services": {
+    "title": "Architectural models",
+    "text": "We also 3D print architectural models for architects and developers: watertight remodelling, large models printed in parts and joined, acrylic display boxes, multicolour finishes and built-in lighting.",
+    "steps": ["Remodel", "Print", "Box", "Assemble"],
+    "turnaround": "About a week for a white model."
+  },
+  "contact": {
+    "address": "B-18, Palika Plaza 2, MTH Compound, Indore, Madhya Pradesh 452010",
+    "email": "akshat.architect@gmail.com",
+    "whatsapp": "+91 78289 68429",
+    "instagram": "https://www.instagram.com/agap.3d/",
+    "website": "https://www.studioaangan.in"
+  }
+}
